@@ -884,8 +884,19 @@ img {
 .partner-card-featured {
     cursor: pointer;
     border-color: rgba(0, 255, 204, 0.45);
-    background: linear-gradient(135deg, rgba(17, 40, 76, 0.92) 0%, rgba(12, 28, 56, 0.88) 100%);
+    background: linear-gradient(135deg, rgba(17, 40, 76, 0.95) 0%, rgba(12, 28, 56, 0.92) 100%);
     box-shadow: 0 10px 32px rgba(0, 180, 216, 0.18), inset 0 0 20px rgba(0, 255, 204, 0.05);
+    align-items: flex-start;
+}
+
+@media (min-width: 768px) {
+    .partner-card-featured {
+        grid-column: 1 / -1;
+    }
+}
+
+.partner-card-featured .partner-logo-box {
+    margin-top: 2px;
 }
 
 .partner-card-featured:hover {
@@ -893,8 +904,39 @@ img {
     box-shadow: 0 16px 40px rgba(0, 180, 216, 0.3), 0 0 25px rgba(0, 255, 204, 0.22);
 }
 
-.partner-card-featured:hover .partner-card-info h4 {
+.partner-card-featured:hover .partner-card-info h4,
+.partner-card-featured:hover .partner-title-link {
     color: var(--color-accent);
+}
+
+.partner-title-link {
+    color: #ffffff;
+    text-decoration: none;
+    transition: var(--transition-fast);
+}
+
+.partner-title-link:hover {
+    color: var(--color-accent);
+}
+
+.partner-relationship-desc {
+    font-size: 0.92rem !important;
+    line-height: 1.65;
+    color: #d1d5db !important;
+    margin-top: 8px !important;
+}
+
+.partner-site-link {
+    color: var(--color-accent);
+    text-decoration: underline;
+    text-underline-offset: 3px;
+    font-weight: 600;
+    transition: var(--transition-fast);
+}
+
+.partner-site-link:hover {
+    color: #ffffff;
+    text-decoration: underline;
 }
 
 .partner-logo-box {
