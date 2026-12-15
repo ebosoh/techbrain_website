@@ -86,7 +86,7 @@ export const siteConfig = {
   },
   hero: {
     eyebrow:
-      "AI AGENTS · n8n AUTOMATION · AI SECURITY — ENGINEERED IN NAIROBI, DEPLOYED WORLDWIDE",
+      "AI AGENTS · n8n AUTOMATION · AI SECURITY",
     headlineDesktop:
       "Building the minds, the machines and the defenses of tomorrow.",
     headlineMobile:
