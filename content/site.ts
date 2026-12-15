@@ -88,7 +88,7 @@ export const siteConfig = {
     eyebrow:
       "AI AGENTS · n8n AUTOMATION · AI SECURITY — ENGINEERED IN NAIROBI, DEPLOYED WORLDWIDE",
     headlineDesktop:
-      "Born in Nairobi. Building the minds, the machines and the defenses of tomorrow.",
+      "Building the minds, the machines and the defenses of tomorrow.",
     headlineMobile:
       "We build the minds. We wire the machines. We guard the gates.",
     subheadline:

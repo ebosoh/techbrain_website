@@ -203,7 +203,7 @@ export function HeroSavannah() {
             fetchPriority="high"
             loading="eager"
             decoding="sync"
-            className="h-full w-full object-cover object-center"
+            className="h-full w-full object-cover object-center brightness-[1.18] contrast-[1.08] saturate-[1.1]"
           />
         </picture>
 
@@ -212,14 +212,14 @@ export function HeroSavannah() {
           className="absolute inset-0"
           style={{
             background:
-              "linear-gradient(180deg, rgba(6,14,27,0.35) 0%, rgba(10,25,47,0.22) 38%, rgba(6,14,27,0.88) 76%, rgba(6,14,27,0.98) 100%)",
+              "linear-gradient(180deg, rgba(6,14,27,0.12) 0%, rgba(10,25,47,0.06) 42%, rgba(6,14,27,0.72) 74%, rgba(6,14,27,0.95) 100%)",
           }}
         />
         <div
           className="absolute inset-0 hidden md:block"
           style={{
             background:
-              "radial-gradient(circle at 18% 82%, rgba(6,14,27,0.92) 0%, rgba(10,25,47,0.55) 45%, transparent 75%)",
+              "radial-gradient(circle at 16% 86%, rgba(6,14,27,0.85) 0%, rgba(10,25,47,0.35) 38%, transparent 66%)",
           }}
         />
       </div>

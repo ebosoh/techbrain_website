@@ -33,7 +33,7 @@ export const metadata: Metadata = {
     template: "%s | TechBrain",
   },
   description:
-    "Born in Nairobi, deployed worldwide. TechBrain engineers autonomous AI agents, high-throughput n8n automations and zero-trust AI security for global enterprises.",
+    "Engineered in Africa, deployed worldwide. TechBrain builds autonomous AI agents, high-throughput n8n automations and zero-trust AI security for global enterprises.",
   alternates: {
     canonical: "/",
   },
@@ -58,7 +58,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "TechBrain | Autonomous AI Agents, n8n Automation & AI Security",
     description:
-      "Born in Nairobi. Building the minds, the machines and the defenses of tomorrow.",
+      "Building the minds, the machines and the defenses of tomorrow.",
     images: ["/images/og-share.jpg"],
   },
   icons: {
