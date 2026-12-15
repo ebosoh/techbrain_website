@@ -153,10 +153,10 @@ export const siteConfig = {
     stats: [
       {
         id: "stat-deployments",
-        value: "[XX+]",
+        value: "100+",
         label: "Production Systems Deployed",
-        note: "Editable placeholder — replace with verified count in content/site.ts",
-        isPlaceholder: true,
+        note: "Autonomous agents, n8n workflows & security systems in production",
+        isPlaceholder: false,
       },
       {
         id: "stat-regions",
