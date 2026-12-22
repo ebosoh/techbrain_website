@@ -153,6 +153,55 @@ h6 {
   animation-play-state: paused;
 }
 
+/* Futuristic Logo Tagline Animations */
+@keyframes tagline-shimmer {
+  0% {
+    background-position: 200% 50%;
+  }
+  100% {
+    background-position: -200% 50%;
+  }
+}
+
+@keyframes tagline-scan {
+  0% {
+    transform: translateX(-100%);
+    opacity: 0;
+  }
+  20% {
+    opacity: 1;
+  }
+  80% {
+    opacity: 1;
+  }
+  100% {
+    transform: translateX(320%);
+    opacity: 0;
+  }
+}
+
+.futuristic-tagline-text {
+  background: linear-gradient(
+    90deg,
+    #94a3b8 0%,
+    #00b4d8 22%,
+    #00ffcc 36%,
+    #ffffff 42%,
+    #00ffcc 48%,
+    #00b4d8 62%,
+    #94a3b8 100%
+  );
+  background-size: 250% 100%;
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: tagline-shimmer 5.5s linear infinite;
+}
+
+.futuristic-tagline-scan {
+  animation: tagline-scan 3.8s cubic-bezier(0.4, 0, 0.2, 1) infinite;
+}
+
 /* Reduced motion */
 @media (prefers-reduced-motion: reduce) {
   html {

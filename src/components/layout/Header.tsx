@@ -5,6 +5,7 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { Menu, X, ArrowUpRight } from "lucide-react";
 import { siteConfig } from "@/content/site";
+import { BrandLogo } from "@/components/layout/BrandLogo";
 
 export function Header() {
   const [scrolled, setScrolled] = useState(false);
@@ -40,16 +41,10 @@ export function Header() {
       <div className="mx-auto flex h-16 max-w-7xl items-center justify-between px-4 sm:px-6 lg:h-20 lg:px-8">
         <Link
           href="/"
-          className="flex min-h-[48px] items-center gap-2.5 rounded-lg pr-2"
+          className="flex min-h-[48px] items-center rounded-lg pr-2"
           aria-label="TechBrain Home"
         >
-          <img
-            src={siteConfig.brand.logo}
-            alt="TechBrain AI"
-            width={64}
-            height={48}
-            className="h-10 w-auto object-contain sm:h-11"
-          />
+          <BrandLogo size="header" />
         </Link>
 
         {/* Desktop Nav */}

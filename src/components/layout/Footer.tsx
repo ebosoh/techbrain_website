@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { siteConfig } from "@/content/site";
+import { BrandLogo } from "@/components/layout/BrandLogo";
 
 export function Footer() {
   return (
@@ -7,15 +8,8 @@ export function Footer() {
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className="grid gap-10 md:grid-cols-12">
           <div className="md:col-span-5">
-            <Link href="/" className="inline-flex items-center gap-3">
-              <img
-                src={siteConfig.brand.logo}
-                alt="TechBrain AI"
-                width={64}
-                height={48}
-                className="h-12 w-auto object-contain"
-                loading="lazy"
-              />
+            <Link href="/" className="inline-flex items-center" aria-label="TechBrain Home">
+              <BrandLogo size="footer" lazy />
             </Link>
             <p className="mt-4 max-w-sm text-sm leading-relaxed text-[var(--brand-text-muted)]">
               {siteConfig.brand.tagline}

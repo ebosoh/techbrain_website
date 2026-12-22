@@ -57,6 +57,7 @@ export const siteConfig = {
     name: "TechBrain",
     legalName: "TechBrain Enterprise",
     tagline: "Engineered in Africa, Built for the World.",
+    logoTagline: "Your AI & Automation Partner",
     hq: "Nairobi, Kenya",
     email: "hudson.eboso@techbrain.africa",
     phone: "+254 780 010 010",
