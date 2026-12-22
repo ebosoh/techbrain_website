@@ -18,7 +18,7 @@ export function ServiceTiles() {
               THREE DISCIPLINES
             </span>
             <h2 className="mt-2 text-3xl font-bold tracking-tight text-white sm:text-4xl">
-              Focused engineering. No filler.
+              Focused engineering. Real Results.
             </h2>
           </div>
           <Link
